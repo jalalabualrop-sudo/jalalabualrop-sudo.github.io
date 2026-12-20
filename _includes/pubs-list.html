@@ -1,0 +1,32 @@
+{% include base_path %}
+{% assign L = include.lang %}
+{% assign ui = site.data.i18n[L] %}
+{% assign count = 0 %}
+{% for item in site.publications reversed %}
+  {% assign right_kind = true %}
+  {% if include.kind == 'books' and item.category != 'books' %}{% assign right_kind = false %}{% endif %}
+  {% if include.kind != 'books' and item.category == 'books' %}{% assign right_kind = false %}{% endif %}
+  {% assign show = false %}
+  {% if right_kind %}
+    {% if item.lang == L %}
+      {% assign show = true %}
+    {% elsif item.original %}
+      {% assign has_local = false %}
+      {% if item.ref %}
+        {% for other in site.publications %}{% if other.ref == item.ref and other.lang == L %}{% assign has_local = true %}{% endif %}{% endfor %}
+      {% endif %}
+      {% unless has_local %}{% assign show = true %}{% endunless %}
+    {% endif %}
+  {% endif %}
+  {% if show %}
+    {% assign count = count | plus: 1 %}
+    <div class="list__item">
+      <article class="archive__item" lang="{{ item.lang }}" dir="{{ site.data.i18n[item.lang].dir | default: 'ltr' }}">
+        <h2 class="archive__item-title"><a href="{{ base_path }}{{ item.url }}" rel="permalink">{{ item.title }}</a>{% if item.lang != L %} <span class="lang-badge">{{ site.data.i18n[item.lang].short }}</span>{% endif %}</h2>
+        <p>{% if item.venue %}<i>{{ item.venue }}</i>, {% endif %}{{ item.date | date: "%Y" }}</p>
+        {% if item.excerpt %}<div class="archive__item-excerpt">{{ item.excerpt | markdownify }}</div>{% endif %}
+      </article>
+    </div>
+  {% endif %}
+{% endfor %}
+{% if count == 0 %}<p>{{ ui.soon }}</p>{% endif %}

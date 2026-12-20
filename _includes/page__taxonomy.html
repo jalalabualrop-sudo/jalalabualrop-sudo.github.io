@@ -1,9 +1,4 @@
-{% include base_path %}
-
-{% if site.tag_archive.type and page.tags[0] %}
-  {% include tag-list.html %}
-{% endif %}
-
-{% if site.category_archive.type and page.categories[0] and page.collection != 'publications' %}
-  {% include category-list.html %}
+{% assign L = page.lang | default: 'en' %}
+{% if page.tags %}
+<p class="page__taxonomy">{% for tag in page.tags %}<span class="tag-chip">{{ site.data.i18n[L].tags[tag] | default: tag }}</span>{% endfor %}</p>
 {% endif %}

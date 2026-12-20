@@ -1,0 +1,39 @@
+{% include base_path %}
+{% assign L = include.lang %}
+{% assign ui = site.data.i18n[L] %}
+{% assign count = 0 %}
+{% capture items_html %}
+{% for item in site.posts %}
+  {% assign show = false %}
+  {% if item.lang == L %}
+    {% assign show = true %}
+  {% elsif item.original %}
+    {% assign has_local = false %}
+    {% if item.ref %}
+      {% for other in site.posts %}{% if other.ref == item.ref and other.lang == L %}{% assign has_local = true %}{% endif %}{% endfor %}
+    {% endif %}
+    {% unless has_local %}{% assign show = true %}{% endunless %}
+  {% endif %}
+  {% if show %}
+    {% assign count = count | plus: 1 %}
+    <div class="list__item reflection-item" data-tags="{{ item.tags | join: ' ' }}">
+      <article class="archive__item" lang="{{ item.lang }}" dir="{{ site.data.i18n[item.lang].dir | default: 'ltr' }}">
+        <h2 class="archive__item-title"><a href="{{ base_path }}{{ item.url }}" rel="permalink">{{ item.title }}</a>{% if item.lang != L %} <span class="lang-badge">{{ site.data.i18n[item.lang].short }}</span>{% endif %}</h2>
+        <p class="page__date"><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ item.date | date: "%Y-%m-%d" }}{% for tag in item.tags %} <span class="tag-chip">{{ ui.tags[tag] | default: tag }}</span>{% endfor %}</p>
+        {% if item.excerpt %}<div class="archive__item-excerpt">{{ item.excerpt | markdownify }}</div>{% endif %}
+      </article>
+    </div>
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+{% if count > 0 %}
+  <div class="filter-bar">
+    <button type="button" class="filter-btn is-active" data-filter="all">{{ ui.all }}</button>
+    <button type="button" class="filter-btn" data-filter="philosophy">{{ ui.tags.philosophy }}</button>
+    <button type="button" class="filter-btn" data-filter="life-stories">{{ ui.tags['life-stories'] }}</button>
+  </div>
+  {{ items_html }}
+  <script src="{{ base_path }}/assets/js/reflections-filter.js" defer></script>
+{% else %}
+  <p>{{ ui.soon }}</p>
+{% endif %}

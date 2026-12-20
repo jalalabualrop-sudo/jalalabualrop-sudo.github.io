@@ -1,0 +1,43 @@
+# Interface texts for each language.
+en:
+  name: English
+  short: EN
+  dir: ltr
+  follow: Follow
+  email: Email
+  all: All
+  soon: "Coming soon."
+  published_in: "Published in"
+  cite: "Recommended citation"
+  paper: "Download paper"
+  tags:
+    philosophy: Philosophy
+    life-stories: "Life stories"
+ar:
+  name: العربية
+  short: عربي
+  dir: rtl
+  follow: "تواصل معي"
+  email: "البريد الإلكتروني"
+  all: "الكل"
+  soon: "قريباً."
+  published_in: "نُشر في"
+  cite: "الاستشهاد المقترح"
+  paper: "تحميل البحث"
+  tags:
+    philosophy: "فلسفة"
+    life-stories: "قصص حياتية"
+ru:
+  name: Русский
+  short: RU
+  dir: ltr
+  follow: "Контакты"
+  email: "Эл. почта"
+  all: "Все"
+  soon: "Скоро."
+  published_in: "Опубликовано в"
+  cite: "Рекомендуемая цитата"
+  paper: "Скачать статью"
+  tags:
+    philosophy: "Философия"
+    life-stories: "Жизненные истории"
