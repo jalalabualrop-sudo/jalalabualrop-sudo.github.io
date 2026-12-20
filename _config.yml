@@ -25,8 +25,11 @@ author:
   avatar           : "profile.png"
   name             : "Jalal Abu-Alrop"
   bio              : "Researcher in banking efficiency, machine learning and financial stability"
-  email            : "jalabalualrop@gmail.com"
+  email            : "jalalabualrop@gmail.com"
+  googlescholar    : "https://scholar.google.com/citations?user=lzxa_7YAAAAJ&hl=en"
   orcid            : "https://orcid.org/0000-0002-6559-1775"
+  researchgate     : "https://www.researchgate.net/profile/Jalal-Abu-Alrop"
+  scopus           : "https://www.scopus.com/authid/detail.uri?authorId=57226165253"
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

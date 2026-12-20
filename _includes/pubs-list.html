@@ -1,32 +1,27 @@
 {% include base_path %}
 {% assign L = include.lang %}
 {% assign ui = site.data.i18n[L] %}
-{% assign count = 0 %}
-{% for item in site.publications reversed %}
-  {% assign right_kind = true %}
-  {% if include.kind == 'books' and item.category != 'books' %}{% assign right_kind = false %}{% endif %}
-  {% if include.kind != 'books' and item.category == 'books' %}{% assign right_kind = false %}{% endif %}
-  {% assign show = false %}
-  {% if right_kind %}
-    {% if item.lang == L %}
-      {% assign show = true %}
-    {% elsif item.original %}
-      {% assign has_local = false %}
-      {% if item.ref %}
-        {% for other in site.publications %}{% if other.ref == item.ref and other.lang == L %}{% assign has_local = true %}{% endif %}{% endfor %}
-      {% endif %}
-      {% unless has_local %}{% assign show = true %}{% endunless %}
+{% if include.kind == 'books' %}
+  {% assign cats = 'books' | split: ',' %}
+{% else %}
+  {% assign cats = 'manuscripts,russian,conferences,datasets' | split: ',' %}
+{% endif %}
+{% assign total = 0 %}
+{% for cat in cats %}
+  {% assign cat_items = site.data.publications | where: 'category', cat %}
+  {% if cat_items.size > 0 %}
+    {% assign total = total | plus: cat_items.size %}
+    {% if include.kind != 'books' %}
+      {% assign ckey = 'cat_' | append: cat %}
+      <h2 class="archive__subtitle">{{ ui[ckey] }}</h2>
     {% endif %}
-  {% endif %}
-  {% if show %}
-    {% assign count = count | plus: 1 %}
-    <div class="list__item">
-      <article class="archive__item" lang="{{ item.lang }}" dir="{{ site.data.i18n[item.lang].dir | default: 'ltr' }}">
-        <h2 class="archive__item-title"><a href="{{ base_path }}{{ item.url }}" rel="permalink">{{ item.title }}</a>{% if item.lang != L %} <span class="lang-badge">{{ site.data.i18n[item.lang].short }}</span>{% endif %}</h2>
-        <p>{% if item.venue %}<i>{{ item.venue }}</i>, {% endif %}{{ item.date | date: "%Y" }}</p>
-        {% if item.excerpt %}<div class="archive__item-excerpt">{{ item.excerpt | markdownify }}</div>{% endif %}
-      </article>
-    </div>
+    <ul class="pub-list">
+    {% for item in cat_items %}
+      {% assign tkey = 'title_' | append: L %}
+      {% assign ttl = item[tkey] | default: item.title %}
+      <li dir="auto">{% if item.authors %}{{ item.authors }} {% endif %}{% if item.year %}({{ item.year }}). {% endif %}<strong>{{ ttl }}</strong>{% if item.orig_title %} <span class="orig-title" lang="ru" dir="ltr">[{{ item.orig_title }}]</span>{% endif %}.{% if item.venue %} <em>{{ item.venue }}</em>{% if item.details %}, {{ item.details }}{% endif %}.{% elsif item.details %} {{ item.details }}.{% endif %}{% if item.doi %} <a href="https://doi.org/{{ item.doi }}">DOI</a>{% endif %}{% if item.url %} <a href="{{ item.url }}">{{ ui.link }}</a>{% endif %}</li>
+    {% endfor %}
+    </ul>
   {% endif %}
 {% endfor %}
-{% if count == 0 %}<p>{{ ui.soon }}</p>{% endif %}
+{% if total == 0 %}<p>{{ ui.soon }}</p>{% endif %}

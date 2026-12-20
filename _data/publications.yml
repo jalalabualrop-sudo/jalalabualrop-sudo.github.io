@@ -1,0 +1,192 @@
+# Publications list (papers, conferences, datasets and books).
+# Each entry: title, authors, year, venue, details, doi (optional), url (optional), category.
+# Categories: manuscripts (journal articles), russian, conferences, datasets, books.
+# For a book add title_ar, title_en, title_ru and category: books. Order inside each category = order here (newest first).
+# Example book entry (remove the leading # to use it):
+# - title: "Book title"
+#   title_ar: "عنوان الكتاب"
+#   year: 2025
+#   venue: "Publisher"
+#   category: books
+#   url: "https://link"
+
+- title: 'Empirically benchmarked relative financial structure and bank efficiency: DEA evidence from U.S. depository institutions (2000–2020)'
+  authors: Abu-Alrop, J.H.A.
+  year: 2026
+  venue: Innovation Economics
+  details: '1(2): 164–185'
+  category: manuscripts
+  doi: 10.3934/InnoEcon2026009
+- title: 'Comparative Evaluation of Quality of Life Indicators: Towards Developing a Comprehensive Standard Model for Measuring Quality of Life'
+  authors: Abu-Alrop, J.H.A.
+  year: 2025
+  venue: European Journal of Government and Economics
+  details: '14(1): 71–95'
+  category: manuscripts
+  doi: 10.17979/ejge.2025.14.1.11247
+- title: 'Assessing and Forecasting the Efficiency of Russian Banks (2000–2026): A DEA, Panel Data, and Monte Carlo Simulation Approach'
+  authors: Abu-Alrop, J.H.A.
+  year: 2025
+  venue: Russian Journal of Economics
+  details: '11: 76–92'
+  category: manuscripts
+  doi: 10.32609/j.ruje.11.144303
+- title: Are Financial Risks Rewarded with Appropriate Returns in Russian Banks?
+  authors: Abu-Alrop, J.H.A.
+  year: 2021
+  venue: Industrial Engineering & Management Systems
+  details: '20(4): 743–755'
+  category: manuscripts
+  doi: 10.7232/iems.2021.20.4.743
+  url: http://www.iemsjl.org/journal/article.php?code=81824
+- title: The Impact of Risk on The Performance of Russian Banks
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Industrial Engineering & Management Systems
+  details: '19(4): 866–876'
+  category: manuscripts
+  doi: 10.7232/iems.2020.19.4.866
+  url: http://www.iemsjl.org/journal/article.php?code=77183
+- title: Assess the Efficiency of Operational Risk Management in Russian Banks
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Issues of Risk Analysis
+  details: '17(2): 102–119'
+  category: manuscripts
+  doi: 10.32686/1812-5220-2020-17-2-102-119
+  url: https://www.risk-journal.com/jour/article/view/383
+- title: Impact of Credit Risk on The Performance of Russian Commercial Banks
+  authors: Abu-Alrop, J.H.A. & Koch, I.A.
+  year: 2020
+  venue: Journal of Applied Economic Research
+  details: '19(1): 5–18'
+  category: manuscripts
+  url: https://journalaer.ru/ru/arkhiv/journal/204/article/2410/
+- title: Evaluate the Performance of Russian Banks by Using Traditional Performance Indicators “2008–2017”
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Академическая публицистика
+  details: 'No. 5: 138–144'
+  category: manuscripts
+  url: https://aeterna-ufa.ru/sbornik/AP-2020-05.pdf
+- title: Evaluate the Efficiency of Liquidity Management in Russian Banks
+  authors: Abu-Alrop, J.H.A.
+  year: 2019
+  venue: International Journal of Economics and Financial Modelling
+  details: '4(1): 25–43'
+  category: manuscripts
+  doi: 10.20448/811.4.1.25.43
+  url: https://onlinesciencepublishing.com/index.php/ijefm/article/view/318
+- title: Influence of Financial Risks on the Performance Results of Russian Banks (2016–2017)
+  orig_title: Влияние финансовых рисков на результаты деятельности российских банков (2016–2017)
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: 'Современная наука: актуальные проблемы теории и практики: Экономика и право'
+  details: 'No. 3: 13–18'
+  category: russian
+  url: http://www.nauteh-journal.ru/index.php/1/2020/%E2%84%9603/664eee74-6bc7-4475-b2fb-3f67278ac4c7
+- title: Assessment of the Effectiveness of Russian Banks Based on Risk, Leverage, Competition and Profitability (2016–2017)
+  orig_title: 'Оценка эффективности российских банков на основе: риска, левериджа, конкуренции и прибыльности (2016–2017)'
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: 'Современная наука: актуальные проблемы теории и практики: Экономика и право'
+  details: 'No. 3: 7–12'
+  category: russian
+  url: http://www.nauteh-journal.ru/index.php/1/2020/%E2%84%9603/664eee74-6bc7-4475-b2fb-3f67278ac4c7
+- title: Analysis and Assessment of Risk Levels in Russian Banks Depending on the Size of Banks (2008–2017)
+  orig_title: Анализ и оценка уровней риска в российских банках в зависимости от размера банков (2008–2017)
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Colloquium-journal
+  details: 'No. 9 (61), part 6: 9–15'
+  category: russian
+  url: https://colloquium-journal.org/wp-content/uploads/2022/05/Colloquium-journal-2020-61-6.pdf
+- title: 'The Concept of Interest Rate Risk in Banks: Russian Banks (2008–2017)'
+  orig_title: 'Концепция процентного риска в банках: российские банки (2008–2017)'
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Colloquium-journal
+  details: 'No. 7 (59), part 5: 27–29'
+  category: russian
+  url: https://colloquium-journal.org/wp-content/uploads/2022/05/Colloquium-journal-2020-59-5.pdf
+- title: The Concept of Productivity and Efficiency in Banks
+  orig_title: Концепция продуктивности и эффективности в банках
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Академическая публицистика
+  details: 'No. 1: 35–39'
+  category: russian
+  url: https://aeterna-ufa.ru/sbornik/AP-2020-01.pdf
+- title: Analytical View on the Use of Funds in Russian Banks (2008–2017)
+  orig_title: Аналитический взгляд на использование средств в российских банках (2008–2017)
+  authors: Abu-Alrop, J.H.A.
+  year: 2020
+  venue: Академическая публицистика
+  details: 'No. 1: 32–35'
+  category: russian
+  url: https://aeterna-ufa.ru/sbornik/AP-2020-01.pdf
+- title: Virtual Conference on Economic Transformations of the Central Asian Region and the Influence of China, Russia, and the U.S. (participation)
+  year: 2021
+  details: 26–27 October 2021
+  category: conferences
+  url: https://www.ieeca.org/journal/index.php/JEECAR/CentralAsiaConference
+- title: Liquidity Risk in Banks
+  year: 2020
+  details: Penza, Russia, 16–17 March 2020, pp. 3–4
+  category: conferences
+  url: https://www.elibrary.ru/item.asp?id=42732929
+  authors: Abu-Alrop, J.H.A.
+  venue: 'IV International Scientific and Practical Conference: Management and Economics of the National Economy of Russia'
+- title: Key Indicators of Bank Efficiency
+  year: 2020
+  details: Moscow, Russia, 16 March 2020, pp. 9–17
+  category: conferences
+  url: https://www.elibrary.ru/item.asp?id=42629879
+  authors: Abu-Alrop, J.H.A.
+  venue: 'XXXVI International Scientific and Practical Conference: Economics and Management'
+- title: Analytical View at the Sources of Funds in Russian Banks “2008–2017”
+  year: 2020
+  details: Penza, Russia, 12 January 2020, pp. 41–43
+  category: conferences
+  url: https://www.elibrary.ru/item.asp?id=41719662
+  authors: Abu-Alrop, J.H.A.
+  venue: 'IX International Scientific and Practical Conference: Innovative Development of Science and Education'
+- title: 'The Efficiency of Risk Management in Banks: Risk-Return Frontier Concept'
+  year: 2019
+  details: Kazan, Russia, 28–29 November 2019, pp. 347–349
+  category: conferences
+  url: https://elibrary.ru/item.asp?id=42879083&pf=1
+  authors: Abu-Alrop, J.H.A.
+  venue: International Youth Symposium on Management, Economics and Finance
+- title: Use the DEA Application to Measure Banks' Efficiency
+  year: 2019
+  details: Penza, Russia, 7 September 2019, pp. 102–104
+  category: conferences
+  url: https://elibrary.ru/item.asp?id=39386389
+  authors: Abu-Alrop, J.H.A.
+  venue: 'XVI International Scientific and Practical Conference: Science and Education (European Scientific Conference)'
+- title: Risk Definition in Banks
+  year: 2019
+  details: Moscow, Russia, 16 May 2019, pp. 79–80
+  category: conferences
+  url: https://elibrary.ru/item.asp?id=38550966
+  authors: Abu-Alrop, J.H.A.
+  venue: 'The Modern World Economy: Problems and Perspectives in the Age of Digital Technology and Biotechnology Development (second international round table)'
+- title: US Banks Financial Data (2000–2020)
+  authors: Abu-Alrop, J.H.A.
+  year: 2025
+  venue: Harvard Dataverse
+  category: datasets
+  doi: 10.7910/DVN/JYHLQP
+- title: 'European Panel Data: Quality of Life, Governance, Economy, Education, and Health (2012–2017)'
+  authors: Abu-Alrop, J.H.A.
+  year: 2025
+  venue: Harvard Dataverse
+  category: datasets
+  doi: 10.7910/DVN/MTTFJR
+- title: Financial Data of Russian Banks (2000–2023)
+  authors: Abu-Alrop, J.H.A.
+  year: 2025
+  venue: Harvard Dataverse
+  category: datasets
+  doi: 10.7910/DVN/DWUUQJ

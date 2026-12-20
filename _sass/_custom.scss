@@ -55,6 +55,22 @@
   background: var(--global-text-color);
 }
 
+.pub-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+
+.pub-list li {
+  margin-bottom: 0.9em;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.pub-list .orig-title {
+  font-style: italic;
+}
+
 /* Right-to-left (Arabic) */
 html[dir="rtl"] {
   .icon-pad-right {

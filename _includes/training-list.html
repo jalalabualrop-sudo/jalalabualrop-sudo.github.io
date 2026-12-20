@@ -1,0 +1,9 @@
+{% assign ui = site.data.i18n[include.lang] %}
+<div markdown="0">
+<h1 id="training">{{ ui.training }}</h1>
+<ul class="pub-list">
+{% for item in site.data.training %}
+<li dir="auto"><strong>{{ item.title }}</strong>. {{ item.org }}{% if item.place %}, {{ item.place }}{% endif %}, {{ item.date }}.{% if item.url %} <a href="{{ item.url }}">{{ ui.link }}</a>{% endif %}</li>
+{% endfor %}
+</ul>
+</div>
