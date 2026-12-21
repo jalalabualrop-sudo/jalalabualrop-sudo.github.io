@@ -7,10 +7,10 @@ en:
       url: /en/publications/
     - title: "Books"
       url: /en/books/
-    - title: "Reflections"
-      url: /en/reflections/
     - title: "Training"
       url: /en/training/
+    - title: "Reflections"
+      url: /en/reflections/
     - title: "CV"
       url: /en/cv/
 ar:
@@ -21,10 +21,10 @@ ar:
       url: /ar/publications/
     - title: "الكتب"
       url: /ar/books/
-    - title: "تأملات"
-      url: /ar/reflections/
     - title: "التدريب"
       url: /ar/training/
+    - title: "تأملات"
+      url: /ar/reflections/
     - title: "السيرة الذاتية"
       url: /ar/cv/
 ru:
@@ -35,9 +35,9 @@ ru:
       url: /ru/publications/
     - title: "Книги"
       url: /ru/books/
-    - title: "Размышления"
-      url: /ru/reflections/
     - title: "Обучение"
       url: /ru/training/
+    - title: "Размышления"
+      url: /ru/reflections/
     - title: "Резюме"
       url: /ru/cv/

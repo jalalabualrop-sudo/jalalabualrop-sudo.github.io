@@ -87,6 +87,35 @@
   font-weight: 700;
 }
 
+.beliefs-bar {
+  padding: 0.55em 1em;
+  text-align: center;
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--global-text-color);
+  background: var(--global-bg-color);
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.beliefs-bar .belief {
+  display: none;
+  margin: 0;
+}
+
+.beliefs-bar .belief.is-active {
+  display: block;
+  animation: beliefFade 0.8s ease;
+}
+
+@keyframes beliefFade {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .beliefs-bar .belief.is-active { animation: none; }
+}
+
 /* Right-to-left (Arabic) */
 html[dir="rtl"] {
   .icon-pad-right {

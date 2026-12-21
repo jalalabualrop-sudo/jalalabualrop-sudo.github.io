@@ -1,0 +1,11 @@
+# Short phrases shown one after another in a bar under the menu (each for 5 seconds).
+# Write each phrase on its own line between quotation marks, starting with a dash and two spaces.
+# Leave a language as [] to show no bar in that language.
+#
+# Example:
+# ar:
+#   - "أؤمن بأن المعرفة حق للجميع"
+#   - "أؤمن بأن الأسئلة أهم من الأجوبة الجاهزة"
+en: []
+ar: []
+ru: []
