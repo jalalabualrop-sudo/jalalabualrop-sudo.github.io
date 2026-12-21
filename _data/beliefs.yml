@@ -1,11 +1,16 @@
-# Short phrases shown one after another in a bar under the menu (each for 5 seconds).
-# Write each phrase on its own line between quotation marks, starting with a dash and two spaces.
-# Leave a language as [] to show no bar in that language.
-#
-# Example:
-# ar:
-#   - "أؤمن بأن المعرفة حق للجميع"
-#   - "أؤمن بأن الأسئلة أهم من الأجوبة الجاهزة"
-en: []
-ar: []
-ru: []
+# Short phrases shown in a bar under the menu. A random phrase appears and changes every 5 seconds.
+# Write each phrase on its own line between quotation marks, starting with two spaces and a dash.
+# To show no bar in a language, write [] after its name (for example:  ru: []).
+# The phrases below are samples: replace them with your own.
+en:
+  - "I believe knowledge belongs to everyone."
+  - "I believe economic theory is a product of history, not a fixed truth."
+  - "I believe good questions matter more than ready-made answers."
+ar:
+  - "أؤمن بأن المعرفة حق للجميع."
+  - "أؤمن بأن النظرية الاقتصادية نتاج تاريخها وليست حقيقة ثابتة."
+  - "أؤمن بأن الأسئلة الجيدة أهم من الأجوبة الجاهزة."
+ru:
+  - "Я верю, что знание принадлежит каждому."
+  - "Я верю, что экономическая теория — продукт истории, а не неизменная истина."
+  - "Я верю, что хорошие вопросы важнее готовых ответов."
