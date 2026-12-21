@@ -9,6 +9,8 @@ en:
       url: /en/books/
     - title: "Reflections"
       url: /en/reflections/
+    - title: "Training"
+      url: /en/training/
     - title: "CV"
       url: /en/cv/
 ar:
@@ -21,6 +23,8 @@ ar:
       url: /ar/books/
     - title: "تأملات"
       url: /ar/reflections/
+    - title: "التدريب"
+      url: /ar/training/
     - title: "السيرة الذاتية"
       url: /ar/cv/
 ru:
@@ -33,5 +37,7 @@ ru:
       url: /ru/books/
     - title: "Размышления"
       url: /ru/reflections/
+    - title: "Обучение"
+      url: /ru/training/
     - title: "Резюме"
       url: /ru/cv/

@@ -71,6 +71,22 @@
   font-style: italic;
 }
 
+.btn.btn--dl {
+  margin: 0 0.4em;
+  padding: 0.15em 0.7em;
+  font-size: 0.8em;
+}
+
+.pub-abstract {
+  margin: 0.5em 0 0;
+  font-size: 0.95em;
+}
+
+.pub-abstract summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
 /* Right-to-left (Arabic) */
 html[dir="rtl"] {
   .icon-pad-right {

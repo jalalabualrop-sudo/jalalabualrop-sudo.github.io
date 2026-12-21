@@ -4,7 +4,7 @@
 {% if include.kind == 'books' %}
   {% assign cats = 'books' | split: ',' %}
 {% else %}
-  {% assign cats = 'manuscripts,russian,conferences,datasets' | split: ',' %}
+  {% assign cats = 'dissertation,manuscripts,russian,conferences,datasets' | split: ',' %}
 {% endif %}
 {% assign total = 0 %}
 {% for cat in cats %}
@@ -19,7 +19,11 @@
     {% for item in cat_items %}
       {% assign tkey = 'title_' | append: L %}
       {% assign ttl = item[tkey] | default: item.title %}
-      <li dir="auto">{% if item.authors %}{{ item.authors }} {% endif %}{% if item.year %}({{ item.year }}). {% endif %}<strong>{{ ttl }}</strong>{% if item.orig_title %} <span class="orig-title" lang="ru" dir="ltr">[{{ item.orig_title }}]</span>{% endif %}.{% if item.venue %} <em>{{ item.venue }}</em>{% if item.details %}, {{ item.details }}{% endif %}.{% elsif item.details %} {{ item.details }}.{% endif %}{% if item.doi %} <a href="https://doi.org/{{ item.doi }}">DOI</a>{% endif %}{% if item.url %} <a href="{{ item.url }}">{{ ui.link }}</a>{% endif %}</li>
+      {% assign akey = 'abstract_' | append: L %}
+      {% assign abs = item[akey] | default: item.abstract_en %}
+      {% assign pdf_path = '/files/papers/' | append: item.id | append: '.pdf' %}
+      {% assign pdf_file = site.static_files | where: 'path', pdf_path | first %}
+      <li dir="auto">{% if item.authors %}{{ item.authors }} {% endif %}{% if item.year %}({{ item.year }}). {% endif %}<strong>{{ ttl }}</strong>{% if item.orig_title %} <span class="orig-title" lang="ru" dir="ltr">[{{ item.orig_title }}]</span>{% endif %}.{% if item.venue %} <em>{{ item.venue }}</em>{% if item.details %}, {{ item.details }}{% endif %}.{% elsif item.details %} {{ item.details }}.{% endif %}{% if item.doi %} <a href="https://doi.org/{{ item.doi }}">DOI</a>{% endif %}{% if item.url %} <a href="{{ item.url }}">{{ ui.link }}</a>{% endif %}{% if pdf_file %} <a class="btn btn--dl" href="{{ base_path }}{{ pdf_path }}" download>{{ ui.download }}</a>{% endif %}{% if abs %}<details class="pub-abstract"><summary>{{ ui.abstract }}</summary><p>{{ abs }}</p></details>{% endif %}</li>
     {% endfor %}
     </ul>
   {% endif %}

@@ -23,3 +23,8 @@
 - ظهور بريدك الإلكتروني في الشريط الجانبي: احذف سطر `email` من `_config.yml` إن لم ترده.
 - صورتك: ارفع `images/profile.png`
 - احذف الملفات التجريبية الثلاثة `_posts/2026-12-20-sample-reflection-*.md`
+
+## أزرار تحميل الأبحاث
+- ارفع ملف كل بحث إلى المجلد `files/papers/` باسمه المذكور في `files/papers/README.txt` (مثل `innovation-economics-2026.pdf`)، فيظهر زر "تحميل PDF" بجانبه تلقائياً.
+- الملخص: أضف `abstract_en` و`abstract_ar` و`abstract_ru` في ملف `_data/publications.yml` لأي مدخل.
+- سيرتك الذاتية: الملف `files/CV-Jalal-Abu-Alrop-en.pdf`. لتحديثه ارفع ملفاً جديداً بالاسم نفسه.
