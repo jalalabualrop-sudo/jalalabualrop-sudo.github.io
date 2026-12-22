@@ -1,6 +1,8 @@
 # Header menu, one list per language.
 en:
   main:
+    - title: "Home"
+      url: /en/
     - title: "About"
       url: /en/about/
     - title: "Publications"
@@ -15,6 +17,8 @@ en:
       url: /en/cv/
 ar:
   main:
+    - title: "الرئيسية"
+      url: /ar/
     - title: "نبذة"
       url: /ar/about/
     - title: "المنشورات"
@@ -29,6 +33,8 @@ ar:
       url: /ar/cv/
 ru:
   main:
+    - title: "Главная"
+      url: /ru/
     - title: "О себе"
       url: /ru/about/
     - title: "Публикации"
