@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "About"
-permalink: /en/
+permalink: /en/about/
 lang: en
 ref: about
 author_profile: true

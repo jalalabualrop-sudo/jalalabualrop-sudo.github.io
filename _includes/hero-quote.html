@@ -1,0 +1,13 @@
+{% include base_path %}
+{% assign L = include.lang %}
+{% assign ui = site.data.i18n[L] %}
+{% assign beliefs = site.data.beliefs[L] %}
+{% if beliefs and beliefs.size > 0 %}
+<div class="hero-quote" id="hero-quote">
+  <blockquote class="hero-text" id="hero-text" aria-live="polite">{{ beliefs[0] | escape }}</blockquote>
+  {% if beliefs.size > 1 %}<button type="button" class="hero-next" id="hero-next"><span aria-hidden="true">&#8635;</span> {{ ui.next_phrase }}</button>{% endif %}
+  <div id="hero-pool" hidden>{% for b in beliefs %}<p>{{ b | escape }}</p>{% endfor %}</div>
+</div>
+<noscript><style>.hero-text { visibility: visible; }</style></noscript>
+<script src="{{ base_path }}/assets/js/hero-quote.js" defer></script>
+{% endif %}

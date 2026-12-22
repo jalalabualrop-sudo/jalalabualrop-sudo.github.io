@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "نبذة"
-permalink: /ar/
+permalink: /ar/about/
 lang: ar
 ref: about
 author_profile: true

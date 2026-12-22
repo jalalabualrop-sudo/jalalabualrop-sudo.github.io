@@ -1,10 +1,1 @@
-{% include base_path %}
-{% assign L = page.lang | default: 'en' %}
-{% assign beliefs = site.data.beliefs[L] %}
-{% if beliefs and beliefs.size > 0 %}
-<div class="beliefs-bar">
-  {% for b in beliefs %}<p class="belief">{{ b }}</p>{% endfor %}
-</div>
-<noscript><style>.beliefs-bar .belief:first-child { display: block; }</style></noscript>
-<script src="{{ base_path }}/assets/js/beliefs.js" defer></script>
-{% endif %}
+{% comment %}Old phrases bar: replaced by hero-quote.html on the home page.{% endcomment %}

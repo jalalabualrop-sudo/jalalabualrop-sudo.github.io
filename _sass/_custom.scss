@@ -116,6 +116,67 @@
   .beliefs-bar .belief.is-active { animation: none; }
 }
 
+.hero-quote {
+  display: flex;
+  align-items: center;
+  gap: 1.2em;
+  margin: 1.5em 0 1.5em;
+  padding: 1.4em 1.6em;
+  border: 1px solid var(--global-border-color);
+  border-inline-start: 4px solid var(--global-text-color);
+  border-radius: 6px;
+}
+
+.hero-text {
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.5em;
+  font-style: italic;
+  line-height: 1.8;
+  visibility: hidden;
+}
+
+.hero-quote.ready .hero-text {
+  visibility: visible;
+}
+
+.hero-text.is-long {
+  font-size: 1.1em;
+  line-height: 1.9;
+}
+
+.hero-text.fade {
+  animation: beliefFade 0.6s ease;
+}
+
+.hero-next {
+  flex: none;
+  padding: 0.5em 1em;
+  font-size: 0.85em;
+  cursor: pointer;
+  color: var(--global-text-color);
+  background: transparent;
+  border: 1px solid var(--global-border-color);
+  border-radius: 999px;
+}
+
+.hero-next:hover {
+  border-color: var(--global-text-color);
+}
+
+@media (max-width: 40em) {
+  .hero-quote {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-next {
+    align-self: center;
+  }
+}
+
 /* Right-to-left (Arabic) */
 html[dir="rtl"] {
   .icon-pad-right {

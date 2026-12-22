@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "О себе"
-permalink: /ru/
+permalink: /ru/about/
 lang: ru
 ref: about
 author_profile: true

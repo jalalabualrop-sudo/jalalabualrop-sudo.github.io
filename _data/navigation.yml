@@ -2,7 +2,7 @@
 en:
   main:
     - title: "About"
-      url: /en/
+      url: /en/about/
     - title: "Publications"
       url: /en/publications/
     - title: "Books"
@@ -16,7 +16,7 @@ en:
 ar:
   main:
     - title: "نبذة"
-      url: /ar/
+      url: /ar/about/
     - title: "المنشورات"
       url: /ar/publications/
     - title: "الكتب"
@@ -30,7 +30,7 @@ ar:
 ru:
   main:
     - title: "О себе"
-      url: /ru/
+      url: /ru/about/
     - title: "Публикации"
       url: /ru/publications/
     - title: "Книги"
