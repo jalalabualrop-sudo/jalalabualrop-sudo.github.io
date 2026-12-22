@@ -3,14 +3,14 @@
 # To show no bar in a language, write [] after its name (for example:  ru: []).
 # The phrases below are samples: replace them with your own.
 en:
-  - "I believe knowledge belongs to everyone."
+  - "A person's true value lies in their soul, and capitalism is the enemy of this soul."
   - "I believe economic theory is a product of history, not a fixed truth."
   - "I believe good questions matter more than ready-made answers."
 ar:
-  - "أؤمن بأن المعرفة حق للجميع."
+  - "قيمة الانسان الحقيقية في روحه والرأسمالية هي عدوة هذه الروح."
   - "أؤمن بأن النظرية الاقتصادية نتاج تاريخها وليست حقيقة ثابتة."
   - "أؤمن بأن الأسئلة الجيدة أهم من الأجوبة الجاهزة."
 ru:
-  - "Я верю, что знание принадлежит каждому."
+  - "Истинная ценность человека заключается в его душе, и капитализм — враг этой души."
   - "Я верю, что экономическая теория — продукт истории, а не неизменная истина."
   - "Я верю, что хорошие вопросы важнее готовых ответов."
