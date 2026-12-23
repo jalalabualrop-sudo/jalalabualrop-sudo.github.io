@@ -2,10 +2,10 @@
 # Check the Arabic and Russian spellings of your name.
 en:
   name: "Jalal Abu Alrop"
-  bio: "Researcher in banking efficiency, machine learning and financial stability"
+  bio: "Researcher in banking efficiency and financial stability"
 ar:
   name: "جلال أبو الرب"
-  bio: "باحث في كفاءة المصارف والتعلّم الآلي والاستقرار المالي"
+  bio: "باحث في كفاءة المصارف والاستقرار المالي"
 ru:
   name: "Джалал Абу-Алроп"
-  bio: "Исследователь эффективности банков, машинного обучения и финансовой стабильности"
+  bio: "Исследователь эффективности банков и финансовой стабильности"
