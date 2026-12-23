@@ -3,14 +3,18 @@
 # Do not use the straight quotation mark " inside a phrase (use « » or “ ” instead).
 # To show no phrase in a language, write [] after its name (for example:  ru: []).
 en:
-  - "A person's true value lies in their soul, and capitalism is the enemy of this soul."
-  - "Freedom is the absence of coercion, and poverty is a lack of money. When a poor person cannot afford a train ticket, they are effectively prevented from boarding the train; and if they tried, state force would intervene to stop them. That is, poverty means being subjected to coercion—which is a deficiency in freedom. Therefore, there is no freedom in the presence of poverty. And the distribution of wealth and money is the distribution of freedom itself. (Cohen)"
-  - "Justice requires neutralizing the impact of brute luck on the distribution of benefits and burdens. What accrues from circumstances beyond an individual's will—such as their social class, innate talent, health, or the environment in which they were raised—cannot justify inequality in shares, because it is neither of the individual's making nor their desert. (Cohen, 1989)"
+  - "A person's true value lies in their soul, and capitalism kills this soul"
+  - "Freedom is defined as the absence of coercion and compulsion. When a poor person cannot afford the price of a basic good or service, they are effectively prevented from obtaining it by coercion and compulsion; for if they tried to board a bus or obtain a meal without paying, state force would intervene to stop them. That is, poverty means being subjected to coercion and compulsion, and it leads to a deficiency in freedom. The more poverty increases, the more freedom decreases. The result is that the distribution of wealth and money is the distribution of freedom itself.
+"
+  - "Justice requires neutralizing the impact of luck on the distribution of benefits and burdens. What accrues from circumstances beyond an individual's will—such as their social class, innate talent, health, or the environment in which they were raised—cannot justify inequality in shares and wealth, because it is neither of the individual's making nor their desert.
+"
 ar:
-  - "قيمة الانسان الحقيقية في روحه والرأسمالية هي عدوة هذه الروح."
-  - "ان الحرّية هي غياب القسر، والفقر هو نقص المال. فالفقير عندما لا يملك ثمن تذكرة القطار يُمنَع فعليا من الصعود إليه، ولو حاول لتدخّلت قوّة الدولة لمنعه، أي إنّ الفقر يعني التعرّض للقسر وهو نقص في الحرية. وبالتالي لا حرية في ظل وجود الفقر. وتوزيع الثروة والمال هو توزيع للحرية ذاتها. (Cohen)."
-  - "أنّ العدالة تقتضي تحييد أثر الحظ الغُفل (Brute Luck) في توزيع المزايا والأعباء، فما يعود إلى ظروف خارجة عن إرادة الفرد كطبقته الاجتماعية، أو موهبته الفطرية، أو صحّته، أو بيئة نشأته لا يمكن أن يبرّر تفاوتاً في النصيب، لأنّه ليس من صنع الفرد ولا من استحقاقه (Cohen, 1989)"
+  - "قيمة الانسان الحقيقية تكمن في روحه، والرأسمالية تقتل هذه الروح"
+  - "تعرف الحرّية بانها غياب القسر والاكراه. والفقير عندما لا يملك ثمن سلعة او خدمة اساسية فهو يُمنَع فعليا من الحصول عليها قسرا وبالاكراه، فلو اراد الصعود الى حافلة او الحصول على وجبة طعام بدون ان يدفع المال ستتدخل قوّة الدولة لمنعه، أي إنّ الفقر يعني التعرّض للقسر والاكراه وهو يؤدي الى نقص في الحرية. فكلما زاد الفقر نقصت الحرية. والنتيجة ان توزيع الثروة والمال هو توزيع للحرية ذاتها."
+  - "أنّ العدالة تقتضي تحييد أثر الحظ الغُفلأنّ العدالة تقتضي تحييد أثر الحظ في توزيع المزايا والأعباء، فما يعود إلى ظروف خارجة عن إرادة الفرد كطبقته الاجتماعية، أو موهبته الفطرية، أو صحّته، أو بيئة نشأته لا يمكن أن يبرّر تفاوتاً في النصيب والثروة، لأنّه ليس من صنع الفرد ولا من استحقاقه (Cohen)"
 ru:
-  - "Истинная ценность человека заключается в его душе, и капитализм — враг этой души."
-  - "Свобода — это отсутствие принуждения, а бедность — это нехватка денег. Когда у бедного человека нет денег на билет на поезд, ему фактически запрещают садиться в поезд, а если бы он попытался, вмешалась бы государственная сила, чтобы остановить его. То есть бедность означает подверженность принуждению, а это недостаток свободы. Следовательно, свободы не существует при наличии бедности. И распределение богатства и денег — это распределение самой свободы. (Коэн)"
-  - "Справедливость требует нейтрализации влияния слепой удачи (brute luck) на распределение благ и тягот. То, что достаётся в силу обстоятельств, не зависящих от воли индивида — таких как его социальный класс, врождённый талант, здоровье или среда, в которой он вырос, — не может оправдывать неравенство в доле, поскольку это не создано индивидом и не является его заслугой. (Коэн, 1989)"
+  - "Истинная ценность человека заключается в его душе, и капитализм убивает эту душу"
+  - "Свобода определяется как отсутствие принуждения и насилия. Когда у бедного человека нет средств на оплату базового товара или услуги, ему фактически препятствуют получить их путём принуждения и насилия: если бы он попытался сесть в автобус или получить еду, не заплатив, вмешалась бы государственная сила, чтобы остановить его. То есть бедность означает подверженность принуждению и насилию и ведёт к недостатку свободы. Чем больше бедность, тем меньше свобода. В результате распределение богатства и денег — это распределение самой свободы.
+"
+  - "Справедливость требует нейтрализации влияния удачи на распределение благ и тягот. То, что достаётся в силу обстоятельств, не зависящих от воли индивида — таких как его социальный класс, врождённый талант, здоровье или среда, в которой он вырос, — не может оправдывать неравенство в доле и богатстве, поскольку это не создано индивидом и не является его заслугой.
+"
