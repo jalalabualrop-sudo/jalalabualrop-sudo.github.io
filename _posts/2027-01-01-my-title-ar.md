@@ -1,6 +1,6 @@
 ---
 title: "نحن اجهل كثيرا مما نظن"
-date: 2027-01-15
+date: 2027-01-01
 permalink: /ar/reflections/my-title/
 lang: ar
 ref: my-title
