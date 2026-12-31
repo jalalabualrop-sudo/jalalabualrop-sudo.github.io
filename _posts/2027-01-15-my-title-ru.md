@@ -5,7 +5,6 @@ permalink: /ar/reflections/my-title/
 lang: ru
 ref: my-title
 original: true
-tags:
 
 ---
 
