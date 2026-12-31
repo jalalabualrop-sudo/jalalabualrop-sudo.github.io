@@ -1,6 +1,6 @@
 ---
 title: "We Are Far More Ignorant Than We Think"
-date: 2027-01-15
+date: 2027-01-01
 permalink: /ar/reflections/my-title/
 lang: en
 ref: my-title
