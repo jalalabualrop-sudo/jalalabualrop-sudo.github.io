@@ -1,7 +1,7 @@
 # Name and short bio shown in the sidebar, one entry per language.
 # Check the Arabic and Russian spellings of your name.
 en:
-  name: "Jalal Abu Alrop"
+  name: "Jalal Abu-Alrop"
   bio: "Researcher in banking efficiency and financial stability"
 ar:
   name: "جلال أبوالرب"
