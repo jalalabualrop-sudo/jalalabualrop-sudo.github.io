@@ -1,5 +1,5 @@
 ---
-title: "نحن فعليا لا نعلم شيئا عن حقيقة هذا الكون"
+title: "نحن اجهل كثيرا مما نظن"
 date: 2027-01-15
 permalink: /ar/reflections/my-title/
 lang: ar
