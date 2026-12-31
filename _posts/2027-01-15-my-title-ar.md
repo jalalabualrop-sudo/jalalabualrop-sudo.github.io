@@ -5,8 +5,6 @@ permalink: /ar/reflections/my-title/
 lang: ar
 ref: my-title
 original: true
-tags:
-  - philosophy
 ---
 
 مرحبا
