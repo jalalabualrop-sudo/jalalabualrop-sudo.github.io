@@ -1,7 +1,7 @@
 ---
 title: "Мы гораздо невежественнее, чем нам кажется"
 date: 2027-01-01
-permalink: /ar/reflections/my-title/
+permalink: /ru/reflections/my-title/
 lang: ru
 ref: my-title
 original: true
