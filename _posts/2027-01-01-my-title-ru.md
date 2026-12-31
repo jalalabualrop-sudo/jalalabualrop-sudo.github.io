@@ -1,6 +1,6 @@
 ---
 title: "Мы гораздо невежественнее, чем нам кажется"
-date: 2027-01-15
+date: 2027-01-01
 permalink: /ar/reflections/my-title/
 lang: ru
 ref: my-title
